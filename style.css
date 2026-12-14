@@ -1,0 +1,10 @@
+:root{color-scheme:light}
+body{margin:0;background:#f4efe4;color:#1a1a1a;font:18px/1.6 "New York","Iowan Old Style",Georgia,serif}
+main{max-width:680px;margin:0 auto;padding:40px 22px 80px}
+nav{display:flex;gap:20px;margin-bottom:18px;font:600 14px/1 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+nav a{color:#1a1a1a;text-decoration:none}
+h1{font-size:2.6em;font-weight:400;margin:.1em 0 .1em;border-top:1px solid #1a1a1a;border-bottom:3px double #1a1a1a;padding:.15em 0}
+h2{font:600 14px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#b3261e;margin:2em 0 .4em}
+.part{border-top:1px solid #1a1a1a;margin-top:2.4em;padding-top:.6em}
+a{color:#b3261e}
+small{color:#5a5650}
